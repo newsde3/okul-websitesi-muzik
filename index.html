@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="CD, plak ve albüm satan müzik mağazası">
+  <meta name="keywords" content="plak, CD, albüm, müzik">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarmal Plak - CD ve Albüm Mağazası</title>
+
+  <!-- Renkler kitaptaki renk psikolojisi tablosundan seçildi (sayfa 31) -->
+  <style>
+    body { background-color: #f5efe6; color: #000000; }
+    h1 { background-color: #000000; color: #f2b134; text-align: center; }
+    h2 { color: #5b52a4; }
+    th { background-color: #5b52a4; color: #ffffff; }
+  </style>
+</head>
+
+<body>
+
+  <!-- Sayfa başlığı: h1 sayfada sadece bir kez kullanılır -->
+  <h1>💿 Sarmal Plak</h1>
+
+  <p>Hoş geldiniz! Burada <strong>CD</strong>, <em>plak</em> ve kaset albümleri bulabilirsiniz.</p>
+  <p><mark>Bu hafta indirim!</mark> Thriller plağı <del>900 TL</del> <ins>750 TL</ins></p>
+
+  <hr>
+
+  <!-- Sıralı liste: ol -->
+  <h2>Haftanın En Çok Satan 5 Albümü</h2>
+  <ol>
+    <li>Pink Floyd - The Dark Side of the Moon</li>
+    <li>Fleetwood Mac - Rumours</li>
+    <li>Michael Jackson - Thriller</li>
+    <li>Nirvana - Nevermind</li>
+    <li>Barış Manço - 2023</li>
+  </ol>
+
+  <hr>
+
+  <!-- Sırasız listeler: ul (type özelliğiyle işaretler farklı) -->
+  <h2>Müzik Türleri</h2>
+
+  <h3 style="background-color: #ef5f3f;">Rock</h3>
+  <ul type="square">
+    <li>Pink Floyd - The Dark Side of the Moon</li>
+    <li>Nirvana - Nevermind</li>
+    <li>Led Zeppelin - IV</li>
+  </ul>
+
+  <h3 style="background-color: #f6a7b3;">Pop</h3>
+  <ul type="circle">
+    <li>Michael Jackson - Thriller</li>
+    <li>Madonna - Like a Virgin</li>
+    <li>ABBA - Gold</li>
+  </ul>
+
+  <h3 style="background-color: #2e6fb7; color: #ffffff;">Caz</h3>
+  <ul type="disc">
+    <li>Miles Davis - Kind of Blue</li>
+    <li>John Coltrane - A Love Supreme</li>
+    <li>Dave Brubeck - Time Out</li>
+  </ul>
+
+  <hr>
+
+  <!-- Tablo: caption, thead, tbody, tfoot, rowspan, colspan -->
+  <h2>Albüm Kataloğu</h2>
+  <table border="1" cellpadding="5">
+    <caption>Mağazadaki Albümler</caption>
+    <thead>
+      <tr>
+        <th>Sanatçı</th>
+        <th>Albüm</th>
+        <th>Format</th>
+        <th>Fiyat</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="2">The Beatles</td>
+        <td>Abbey Road</td>
+        <td>CD</td>
+        <td>350 TL</td>
+      </tr>
+      <tr>
+        <td>Revolver</td>
+        <td>Plak</td>
+        <td>950 TL</td>
+      </tr>
+      <tr>
+        <td>Michael Jackson</td>
+        <td>Thriller</td>
+        <td>Plak</td>
+        <td>750 TL</td>
+      </tr>
+      <tr>
+        <td>Nirvana</td>
+        <td>Nevermind</td>
+        <td>CD</td>
+        <td>320 TL</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="4">Fiyatlara KDV dahildir.</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <hr>
+
+  <!-- Tanım listesi: dl, dt, dd -->
+  <h2>Format Sözlüğü</h2>
+  <dl>
+    <dt>CD</dt>
+    <dd>Lazerle okunan, parlak yüzeyli küçük disk.</dd>
+    <dt>Plak</dt>
+    <dd>Siyah ve büyük disk. Dakikada 33<sup>1</sup>/<sub>3</sub> devirle döner.</dd>
+    <dt>Kaset</dt>
+    <dd>Bantlı, taşınabilir müzik kutusu.</dd>
+  </dl>
+
+  <hr>
+
+  <!-- br: satır atlatır -->
+  <p>
+    <b>İletişim</b><br>
+    <i>Adres:</i> Kadıköy, İstanbul<br>
+    <i>E-posta:</i> bilgi@sarmalplak.com
+  </p>
+
+  <p><small>© 2026 Sarmal Plak | Tüm hakları saklıdır.</small></p>
+
+</body>
+</html>
